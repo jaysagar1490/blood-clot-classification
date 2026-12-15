@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+app/model/resnet50.keras
