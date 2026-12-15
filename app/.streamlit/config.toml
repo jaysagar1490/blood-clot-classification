@@ -1,0 +1,8 @@
+# colours for the app (put this folder next to app.py)
+[theme]
+base = "light"
+primaryColor = "#8B1E2D"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F1F1"
+textColor = "#222222"
+font = "sans serif"
