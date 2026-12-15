@@ -1,4 +1,4 @@
-# colours for the app (put this folder next to app.py)
+# colour theme for the Streamlit app
 [theme]
 base = "light"
 primaryColor = "#8B1E2D"
