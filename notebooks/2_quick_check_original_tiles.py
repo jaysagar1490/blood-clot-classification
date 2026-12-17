@@ -1,15 +1,15 @@
 # %% CELL 1 - settings
 # ---------------------------------------------------------------
 # ORIGINAL TILES check (the "gate" notebook)
-# Our main dataset is colour NORMALISED tiles. The top Kaggle teams
+# main dataset is colour NORMALISED tiles. The top Kaggle teams
 # said colour normalisation made their results worse, so here we
 # test tiles that were cut from the ORIGINAL slides.
 #
 # The tiles come from the 2nd place solution (Ilya Los, 2022):
 #   kaggle.com/code/ilyalos/2nd-place-solution-tiles-generation
-# We did NOT make these tiles, we only read his saved output.
 #
-# What we do (same idea as his solution, kept simple):
+#
+# 
 #   1. EfficientNetB0 (ImageNet), frozen -> 1280 numbers per tile
 #   2. logistic regression on those numbers
 #   3. patient score = average of the patient's tile scores
@@ -71,10 +71,10 @@ print("quick test:", QUICK_TEST)
 
 
 # %% CELL 2 - find the input files
-# we need 3 things added to this notebook (Add Input on the right side):
+#  need 3 things added to this notebook (Add Input on the right side):
 #   1. the OUTPUT of the notebook "2nd place solution - tiles generation"  (data_loaders.pkl)
 #   2. the competition "Mayo Clinic - STRIP AI"                             (train.csv)
-#   3. our own cache notebook "strip-ai-make-cache"                         (train_info.csv etc)
+#   3. own cache notebook "strip-ai-make-cache"                         (train_info.csv etc)
 pickle_file = None
 train_csv_file = None
 cache_folder = None
